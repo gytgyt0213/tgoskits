@@ -1923,6 +1923,7 @@ dependencies = [
  "axvirtio-blk",
  "axvirtio-common",
  "axvirtio-net",
+ "axvm-execution",
  "axvm-types",
  "axvmconfig",
  "bit_field",
@@ -1957,6 +1958,10 @@ dependencies = [
  "x86_64",
  "x86_vlapic",
 ]
+
+[[package]]
+name = "axvm-execution"
+version = "0.1.0"
 
 [[package]]
 name = "axvm-kernel-tests"
